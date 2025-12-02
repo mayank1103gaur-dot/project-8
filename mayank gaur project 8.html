@@ -1,0 +1,142 @@
+<html>
+<head>
+  <title>Photography Portfolio</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    nav {
+      background: #444;
+      text-align: center;
+      padding: 10px;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+    section {
+      padding: 20px;
+    }
+    h2 {
+      border-bottom: 2px solid #444;
+      padding-bottom: 5px;
+    }
+    .gallery {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .gallery img {
+      width: 200px;
+      height: 140px;
+      object-fit: cover;
+      border: 2px solid #ccc;
+    }
+    form {
+      background: #fff;
+      padding: 15px;
+      border: 1px solid #ccc;
+      max-width: 400px;
+    }
+    form input, form textarea, form button {
+      width: 100%;
+      margin: 8px 0;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mayank Photography</h1>
+    <p>Capturing moments that last forever</p>
+  </header>
+
+  <nav>
+    <a href="#categories">Categories</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book a Session</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Categories -->
+  <section id="categories">
+    <h2>Photography Categories</h2>
+    <ul>
+      <li>Portrait Photography</li>
+      <li>Wedding Photography</li>
+      <li>Nature & Landscape</li>
+      <li>Street Photography</li>
+      <li>Product Photography</li>
+    </ul>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="https://via.placeholder.com/200x140?text=Portrait" alt="Portrait">
+      <img src="https://via.placeholder.com/200x140?text=Wedding" alt="Wedding">
+      <img src="https://via.placeholder.com/200x140?text=Nature" alt="Nature">
+      <img src="https://via.placeholder.com/200x140?text=Street" alt="Street">
+      <img src="https://via.placeholder.com/200x140?text=Product" alt="Product">
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking">
+    <h2>Book a Session</h2>
+    <form action="/book" method="post">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Email:</label>
+      <input type="email" name="email" required>
+
+      <label>Phone:</label>
+      <input type="tel" name="phone" required>
+
+      <label>Category:</label>
+      <input type="text" name="category" placeholder="e.g., Wedding, Portrait" required>
+
+      <label>Preferred Date:</label>
+      <input type="date" name="date" required>
+
+      <label>Message:</label>
+      <textarea name="message" rows="4" placeholder="Special requests or details"></textarea>
+
+      <button type="submit">Submit Booking</button>
+    </form>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: mayank@photogXXXXy.com</p>
+    <p>Phone: +91-987654XXXX</p>
+  </section>
+
+  <footer>
+    <p>Mayank Photography</p>
+  </footer>
+
+</body>
+</html>
